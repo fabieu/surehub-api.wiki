@@ -1,2 +1,2 @@
-### SureHub Development API Documentation
+### API Documentation (Development)
 https://app-api.beta.surehub.io/index.html
