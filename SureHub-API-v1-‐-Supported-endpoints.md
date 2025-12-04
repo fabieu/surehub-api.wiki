@@ -1,14 +1,15 @@
 # Endpoint Support Status
 
-- ✅ **Fully Supported** – This endpoint is fully implemented.
-- ⚠️ **Partially Supported** – This endpoint has partial support; some features or parameters may be missing or not fully implemented.
-- ❌ **Not Implemented** – This endpoint is not yet implemented.
+- ✅ **Fully supported** – This endpoint is fully implemented.
+- ⚠️ **Partially supported** – This endpoint has partial support; some features or parameters may be missing or not fully implemented.
+- 🚧 **Not implemented** – This endpoint is not yet implemented.
+- ❌ **Not planned** - This endpoint will not be included.
 
 # Endpoints
 
 ## AnimoPet
 
-- ❌`GET /api/animo/pet`
+- 🚧`GET /api/animo/pet`
 
 ## Authentication
 
@@ -21,18 +22,18 @@
 
 ## Breed
 
-- ❌`GET /api/breed/{breedId}`
-- ❌`GET /api/breed`
+- 🚧`GET /api/breed/{breedId}`
+- 🚧`GET /api/breed`
 
 ## Condition
 
-- ❌`GET /api/condition/{conditionId}`
-- ❌`GET /api/condition`
+- 🚧`GET /api/condition/{conditionId}`
+- 🚧`GET /api/condition`
 
 ## Country
 
-- ❌`GET /api/country/{countryId}`
-- ❌`GET /api/country`
+- 🚧`GET /api/country/{countryId}`
+- 🚧`GET /api/country`
 
 ## Device
 
@@ -49,9 +50,9 @@
 
 ## DeviceControlStatus
 
-- ❌`GET /api/device/{deviceId}/control/status`
-- ❌`GET /api/household/{householdId}/device/control/status`
-- ❌`GET /api/device/{deviceId}/control/status/{requestId}`
+- 🚧`GET /api/device/{deviceId}/control/status`
+- 🚧`GET /api/household/{householdId}/device/control/status`
+- 🚧`GET /api/device/{deviceId}/control/status/{requestId}`
 
 ## DeviceNeedsUpdate
 
@@ -65,11 +66,11 @@
 
 ## DeviceReadiness
 
-- ❌`GET /api/device/{deviceId}/readiness`
+- 🚧`GET /api/device/{deviceId}/readiness`
 
 ## DeviceStatus
 
-- ❌`GET /api/device/{deviceId}/status`
+- 🚧`GET /api/device/{deviceId}/status`
 
 ## DeviceTag
 
@@ -136,12 +137,12 @@
 
 ## Language
 
-- ❌`GET /api/language`
-- ❌`GET /api/language/{languageId}`
+- 🚧`GET /api/language`
+- 🚧`GET /api/language/{languageId}`
 
 ## Me
 
-- ❌`GET /api/me`
+- 🚧`GET /api/me`
 - ❌`PUT /api/me`
 - ❌`DELETE /api/me`
 - ❌`PUT /api/me/accept-terms`
@@ -149,7 +150,7 @@
 
 ## MeClient
 
-- ❌`GET /api/me/client`
+- 🚧`GET /api/me/client`
 - ❌`POST /api/me/client`
 
 ## MeStart
@@ -158,7 +159,7 @@
 
 ## Notification
 
-- ❌`GET /api/notification`
+- 🚧`GET /api/notification`
 
 ## Pet
 
@@ -170,18 +171,18 @@
 
 ## PetCondition
 
-- ❌`GET /api/pet/{petId}/condition`
-- ❌`GET /api/pet/{petId}/condition/{conditionId}`
+- 🚧`GET /api/pet/{petId}/condition`
+- 🚧`GET /api/pet/{petId}/condition/{conditionId}`
 - ❌`PUT /api/pet/{petId}/condition/{conditionId}`
 - ❌`DELETE /api/pet/{petId}/condition/{conditionId}`
 
 ## PetDashboard
 
-- ❌`GET /api/dashboard/pet`
+- 🚧`GET /api/dashboard/pet`
 
 ## PetInsight
 
-- ❌`GET /api/pet/{petId}/insight`
+- 🚧`GET /api/pet/{petId}/insight`
 
 ## PetPosition
 
@@ -191,8 +192,8 @@
 
 ## PetStatus
 
-- ❌`GET /api/pet/status/{deviceId}`
-- ❌`GET /api/pet/{petId}/status/{deviceId}`
+- 🚧`GET /api/pet/status/{deviceId}`
+- 🚧`GET /api/pet/{petId}/status/{deviceId}`
 
 ## Photo
 
@@ -204,19 +205,19 @@
 
 ## Product
 
-- ❌`GET /api/product`
-- ❌`GET /api/product/{productId}`
+- 🚧`GET /api/product`
+- 🚧`GET /api/product/{productId}`
 
 ## ReportHouseholdPet
 
-- ❌`GET /api/report/household/{householdId}/pet/{petId}/aggregate`
-- ❌`GET /api/report/household/{householdId}/pet/{petId}`
-- ❌`GET /api/report/household/{householdId}/pet/{petId}/device/{deviceId}`
+- 🚧`GET /api/report/household/{householdId}/pet/{petId}/aggregate`
+- 🚧`GET /api/report/household/{householdId}/pet/{petId}`
+- 🚧`GET /api/report/household/{householdId}/pet/{petId}/device/{deviceId}`
 
 ## Species
 
-- ❌`GET /api/species`
-- ❌`GET /api/species/{speciesId}`
+- 🚧`GET /api/species`
+- 🚧`GET /api/species/{speciesId}`
 
 ## Start
 
@@ -224,26 +225,26 @@
 
 ## Tag
 
-- ❌`GET /api/tag`
-- ❌`GET /api/tag/{tagId}`
+- 🚧`GET /api/tag`
+- 🚧`GET /api/tag/{tagId}`
 
 ## TagDevice
 
-- ❌`GET /api/tag/{tagId}/device`
-- ❌`GET /api/tag/{tagId}/device/{deviceId}`
+- 🚧`GET /api/tag/{tagId}/device`
+- 🚧`GET /api/tag/{tagId}/device/{deviceId}`
 
 ## Timeline
 
-- ❌`GET /api/timeline`
-- ❌`GET /api/timeline/household/{householdId}`
-- ❌`GET /api/timeline/household/{householdId}/device`
-- ❌`GET /api/timeline/household/{householdId}/pet`
-- ❌`GET /api/timeline/household/{householdId}/user`
+- 🚧`GET /api/timeline`
+- 🚧`GET /api/timeline/household/{householdId}`
+- 🚧`GET /api/timeline/household/{householdId}/device`
+- 🚧`GET /api/timeline/household/{householdId}/pet`
+- 🚧`GET /api/timeline/household/{householdId}/user`
 
 ## Timezone
 
-- ❌`GET /api/timezone`
-- ❌`GET /api/timezone/{timezoneId}`
+- 🚧`GET /api/timezone`
+- 🚧`GET /api/timezone/{timezoneId}`
 
 ## Translation
 
@@ -252,12 +253,12 @@
 
 ## User
 
-- ❌`GET /api/user/{userId}`
+- 🚧`GET /api/user/{userId}`
 
 ## UserSetting
 
-- ❌`GET /api/me/settings`
+- 🚧`GET /api/me/settings`
 - ❌`POST /api/me/settings`
-- ❌`GET /api/me/settings/{key}`
+- 🚧`GET /api/me/settings/{key}`
 - ❌`PUT /api/me/settings/{key}`
 
