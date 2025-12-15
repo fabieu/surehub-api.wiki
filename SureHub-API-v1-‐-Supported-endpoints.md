@@ -44,15 +44,15 @@
 
 ## DeviceControl
 
-- ⚠️`GET /api/device/{deviceId}/control`
+- ✅`GET /api/device/{deviceId}/control`
 - ⚠️`PUT /api/device/{deviceId}/control`
 - ❌`PUT /api/device/{deviceId}/control/async`
 
 ## DeviceControlStatus
 
-- 🚧`GET /api/device/{deviceId}/control/status`
-- 🚧`GET /api/household/{householdId}/device/control/status`
-- 🚧`GET /api/device/{deviceId}/control/status/{requestId}`
+- ❌`GET /api/device/{deviceId}/control/status`
+- ❌`GET /api/household/{householdId}/device/control/status`
+- ❌`GET /api/device/{deviceId}/control/status/{requestId}`
 
 ## DeviceNeedsUpdate
 
